@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Spellbook — Case Study</title>
+  <meta name="description" content="A pocket spellbook that carried my nephews through their first day in the Wizarding World — in three languages, shipped in a day." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__brand" href="index.html">Your Name</a>
+      <ul class="nav__links">
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a class="nav__cta" href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="case">
+    <a class="case__back" href="index.html#work">← All work</a>
+
+    <header class="case-hero">
+      <p class="case-hero__tags">Product Design · PM · iOS Dev (solo) · 2026 · ~1 day</p>
+      <h1 class="case-hero__title">Spellbook</h1>
+      <p class="case-hero__sub">A pocket spellbook that carried my nephews through their first day in the Wizarding World — in three languages, shipped in a day.</p>
+    </header>
+
+    <div class="case-cover" data-accent="4"></div>
+
+    <p class="case-note">IP note: a personal / concept project — fan creation, non-commercial.</p>
+
+    <ul class="metrics">
+      <li class="metric"><span class="metric__num">~1 day</span><span class="metric__label">Concept to shipped</span></li>
+      <li class="metric"><span class="metric__num">3 languages</span><span class="metric__label">ZH / JA / EN</span></li>
+      <li class="metric"><span class="metric__num">Design→iOS</span><span class="metric__label">Solo</span></li>
+      <li class="metric"><span class="metric__num">Field-tested</span><span class="metric__label">Status</span></li>
+    </ul>
+
+    <article class="case-body">
+      <section class="case-section">
+        <h2>Background</h2>
+        <p>This one started with my two nephews, 5 and 7. We were taking them to The Wizarding World of Harry Potter at Universal Studios Japan for the first time, and the whole park is built around interactive spell-casting — you buy an interactive wand, then perform the right wand movement and incantation at marked spots to trigger a real effect. But the signs at each casting spot are only in Japanese and English, and they'd only ever read and watched Harry Potter in Chinese. I didn't want them following the crowd and half-getting it. I wanted them to really cast — and have a day they'd never forget: where each spell is, how to say and do it, and which movie it's from. So I built them a guide: a pocket spellbook that answers those three questions at a glance, in their hands before the trip.</p>
+      </section>
+
+      <section class="case-section">
+        <h2>Strategy</h2>
+        <p>The park only gives you a paper map, and it's not very clear — so it's easy to walk right past a casting spot without knowing it's there. The core decision was to collapse everything you need at a spot — what to say, how to move the wand, where you are, which scene it's from — onto a single glanceable screen, so a first-timer never has to break the moment to look something up. That led to two more decisions. First, the wand motion was the real problem — the effect only fires when you trace the right path, and that's the one thing a paper sign can't teach — so each spell animates the movement for them to copy. Second, I didn't want it to feel like a plain lookup app. The whole park is about feeling like you're inside the story, so saying the spell out loud, the matching movie scene, the music, and the atmosphere were all in the plan from the start, not added at the end — speaking the incantation isn't really about translation, it's part of the magic.</p>
+      </section>
+
+      <section class="case-section">
+        <h2>Detail</h2>
+        <ul class="detail-list">
+          <li><strong>A map so nothing gets missed.</strong> Every spell is pinned to its real park coordinates — the single consolidated guide the park's own signage never gives you — so the group could clear each casting spot in order instead of stumbling onto them by luck.</li>
+          <li><strong>Trace the motion, feel the scene.</strong> The effect only fires when the wand traces the right path, so each spell animates the actual motion alongside the incantation — the part a static sign can't teach — wrapped in the matching movie scene, ambient music, and a dark atmospheric feel. The deliberate line between an app you consult and one that feels like it belongs in the Wizarding World.</li>
+          <li><strong>Three languages, said out loud.</strong> Each spell shows Chinese, Japanese, and English side by side with romanized pronunciation — so my nephews could say the incantation, not just read a sign in two languages they didn't speak, and feel like they were really casting it.</li>
+          <li><strong>Watch the real scene, then cast it.</strong> Each spell names the movie moment it's from and jumps straight to that scene on YouTube — so my nephews could watch the spell in the film, then turn around and cast it themselves.</li>
+          <li><strong>One person, one day, the whole stack.</strong> A SwiftUI iOS 17 app — tri-language cards, the coordinate-keyed spell map with movie cross-references, SpellCard and WandMotion animations, MusicPlayer integration, all on a custom typography system — designed, built, and shipped solo with AI-assisted development, concept to field-tested in about a day.</li>
+        </ul>
+      </section>
+
+      <section class="case-section">
+        <h2>Result</h2>
+        <p>Tested for real at USJ — my nephews loved it, and the whole family used it to find every casting spot without missing one. The proof that a complete, polished product can go from idea to your nephews' hands in a single day.</p>
+      </section>
+    </article>
+
+    <nav class="case-nav" aria-label="Case studies">
+      <a class="case-nav__link" href="case-europe-jobs.html">← Prev: Europe Jobs Board</a>
+      <a class="case-nav__link case-nav__link--next" href="index.html#contact">Get in touch →</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Your Name. Designed &amp; built from scratch.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

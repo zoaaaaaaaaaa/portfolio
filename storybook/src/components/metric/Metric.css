@@ -1,0 +1,23 @@
+.pf-portfolio-metric {
+  display: flex;
+  flex-direction: column;
+  gap: var(--pf-sys-spacing-xs);
+  padding: var(--pf-sys-spacing-l) var(--pf-sys-spacing-l);
+  background: var(--pf-comp-portfolio-metric-bg);
+  border: var(--pf-sys-size-control-border-width) solid
+    var(--pf-comp-portfolio-metric-border);
+  border-radius: var(--pf-comp-portfolio-metric-radius);
+}
+
+.pf-portfolio-metric__num {
+  font-family: var(--pf-comp-portfolio-metric-num-font);
+  font-size: var(--pf-comp-portfolio-metric-num-size);
+  line-height: 1;
+  color: var(--pf-comp-portfolio-metric-num-color);
+}
+
+.pf-portfolio-metric__label {
+  font-family: var(--pf-comp-portfolio-button-font);
+  font-size: var(--pf-comp-portfolio-metric-label-size);
+  color: var(--pf-comp-portfolio-metric-label-color);
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Personal Investing Back-Office — Case Study</title>
+  <meta name="description" content="Two self-hosted bots for running my own money: one consolidates assets across banks, the other reads whether a stock I'm holding is turning bullish or bearish." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__brand" href="index.html">Your Name</a>
+      <ul class="nav__links">
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a class="nav__cta" href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="case">
+    <a class="case__back" href="index.html#work">← All work</a>
+
+    <header class="case-hero">
+      <p class="case-hero__tags">Product Design · Full-stack · Automation (solo) · 2026</p>
+      <h1 class="case-hero__title">A Personal Investing Back-Office</h1>
+      <p class="case-hero__sub">Two bots for running my own money: one that consolidates assets scattered across banks, and one that reads whether a stock I'm holding is turning bullish or bearish. Both self-hosted, both things I just ask.</p>
+    </header>
+
+    <div class="case-cover" data-accent="2"></div>
+
+    <ul class="metrics">
+      <li class="metric"><span class="metric__num">Every bank</span><span class="metric__label">One view</span></li>
+      <li class="metric"><span class="metric__num">24/7</span><span class="metric__label">Self-hosted</span></li>
+      <li class="metric"><span class="metric__num">Multi-currency</span><span class="metric__label">P&amp;L</span></li>
+      <li class="metric"><span class="metric__num">Bullish/Bearish</span><span class="metric__label">On demand</span></li>
+    </ul>
+
+    <article class="case-body">
+      <section class="case-section">
+        <h2>Background</h2>
+        <p>My money was spread across several banks and brokerages, and seeing the whole picture meant logging into each one and doing the math in my head — I never had a single, honest view of what I actually held or how I was doing. The second chore was just as manual: once I owned a stock, the real question was whether I should still be holding it — was it turning bullish or bearish right now? Answering that meant pulling the same pile of indicators every time. Two recurring problems, both screaming to be automated. So I built a bot for each and run them 24/7 on a home server.</p>
+      </section>
+
+      <section class="case-section">
+        <h2>Strategy</h2>
+        <p>The decision was to build my own back-office rather than trust an app, and to keep each bot answering exactly one question I actually ask. The tracker's job is a single honest number: pull holdings from every bank and account into one view, across currencies, and never flatter it. The analysis bot's job is a verdict, not a dashboard — given a stock I hold, read the signals that genuinely move it (who's accumulating versus distributing, margin, moving averages, strength relative to the market) and come back with bullish or bearish, hold or exit. In both cases I'd rather ask a question in plain language than read another table.</p>
+      </section>
+
+      <section class="case-section">
+        <h2>Detail</h2>
+        <ul class="detail-list">
+          <li><strong>One honest number across every bank.</strong> The tracker consolidates holdings scattered across banks and brokerages, values them at live market prices, and normalizes multiple currencies to TWD at live exchange rates — labeled "approximate," because rates drift and claiming precision would be a lie — showing realized vs. unrealized P&amp;L at a glance.</li>
+          <li><strong>A bullish-or-bearish read on demand.</strong> Ask the analysis bot about a stock I hold and it pulls the signals that matter — big-holder accumulation vs. retail, margin, moving averages, strength relative to the market — and returns a plain-language verdict: hold, reduce, or exit.</li>
+          <li><strong>Talk to it, don't log in.</strong> Both run as Discord bots I @-mention — "where do I stand?" / "is this still a hold?" — unattended 24/7 on a home server, redeployed with one command. Infrastructure I own end to end, no subscriptions.</li>
+        </ul>
+      </section>
+
+      <section class="case-section">
+        <h2>Result</h2>
+        <p>The tracker replaced five bank logins with one glance — it's my actual daily financial dashboard. The analysis bot turned a stack of indicators into a single question I can ask in plain language, so deciding whether to hold or sell takes a sentence instead of an evening. Together they're a personal back-office I built instead of bought, because the tools that existed couldn't see across my banks or answer the one question I cared about.</p>
+      </section>
+    </article>
+
+    <nav class="case-nav" aria-label="Case studies">
+      <a class="case-nav__link" href="case-interview-workbench.html">← Prev: AI Interview Workbench</a>
+      <a class="case-nav__link case-nav__link--next" href="case-europe-jobs.html">Next: Europe Jobs Board →</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Your Name. Designed &amp; built from scratch.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

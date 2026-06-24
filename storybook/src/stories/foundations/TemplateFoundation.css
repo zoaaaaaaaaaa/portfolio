@@ -1,0 +1,74 @@
+.pf-foundation {
+  display: grid;
+  gap: var(--pf-sys-spacing-container-xl);
+  min-block-size: 100vh;
+  padding: var(--pf-sys-spacing-container-xl);
+  color: var(--pf-sys-color-on-background);
+  background: var(--pf-sys-color-background);
+}
+
+.pf-foundation__header {
+  display: grid;
+  gap: var(--pf-sys-spacing-xs);
+}
+
+.pf-foundation__header p,
+.pf-foundation__header h2 {
+  margin: var(--pf-sys-spacing-none);
+}
+
+.pf-foundation__header p {
+  color: var(--pf-sys-color-primary);
+  font-size: var(--pf-sys-typescale-caption-sm-size);
+  font-weight: var(--pf-sys-weight-semibold);
+  line-height: var(--pf-sys-typescale-caption-sm-line-height);
+}
+
+.pf-foundation__header h2 {
+  color: var(--pf-sys-color-on-surface-strong);
+  font-size: var(--pf-sys-typescale-title-lg-size);
+  font-weight: var(--pf-sys-weight-semibold);
+  line-height: var(--pf-sys-typescale-title-lg-line-height);
+}
+
+.pf-foundation__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(var(--pf-ref-size-216), 1fr));
+  gap: var(--pf-sys-spacing-screen-gutter);
+  max-inline-size: var(--pf-ref-size-768);
+}
+
+.pf-foundation__swatch {
+  display: flex;
+  gap: var(--pf-sys-spacing-md);
+  align-items: center;
+  padding: var(--pf-sys-spacing-container-lg);
+  background: var(--pf-sys-color-surface);
+  border: var(--pf-sys-spacing-hairline) solid var(--pf-sys-color-outline);
+  border-radius: var(--pf-sys-shape-corner-md);
+}
+
+.pf-foundation__color {
+  flex: none;
+  inline-size: var(--pf-ref-size-48);
+  block-size: var(--pf-ref-size-48);
+  border: var(--pf-sys-spacing-hairline) solid var(--pf-sys-color-outline);
+  border-radius: var(--pf-sys-shape-corner-sm);
+}
+
+.pf-foundation__swatch div {
+  display: grid;
+  gap: var(--pf-sys-spacing-xxs);
+}
+
+.pf-foundation__swatch strong {
+  color: var(--pf-sys-color-on-surface-strong);
+  font-size: var(--pf-sys-typescale-body-sm-size);
+  line-height: var(--pf-sys-typescale-body-sm-line-height);
+}
+
+.pf-foundation__swatch code {
+  color: var(--pf-sys-color-on-surface-medium);
+  font-size: var(--pf-sys-typescale-caption-sm-size);
+  line-height: var(--pf-sys-typescale-caption-sm-line-height);
+}

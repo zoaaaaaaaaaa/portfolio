@@ -1,0 +1,36 @@
+.pf-portfolio-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--pf-sys-spacing-xs);
+  padding: var(--pf-sys-spacing-sm) var(--pf-sys-spacing-xl);
+  border: var(--pf-sys-size-control-border-width) solid transparent;
+  border-radius: var(--pf-comp-portfolio-button-radius);
+  font-family: var(--pf-comp-portfolio-button-font);
+  font-size: var(--pf-comp-portfolio-button-font-size);
+  font-weight: var(--pf-comp-portfolio-button-weight);
+  line-height: 1;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.18s ease, opacity 0.2s ease;
+}
+
+.pf-portfolio-button:active {
+  transform: translateY(1px);
+}
+
+.pf-portfolio-button--primary {
+  background: var(--pf-comp-portfolio-button-primary-bg);
+  color: var(--pf-comp-portfolio-button-primary-label);
+}
+
+.pf-portfolio-button--ghost {
+  background: transparent;
+  border-color: var(--pf-comp-portfolio-button-ghost-border);
+  color: var(--pf-comp-portfolio-button-ghost-label);
+}
+
+.pf-portfolio-button:disabled {
+  opacity: var(--pf-ref-opacity-50);
+  cursor: not-allowed;
+}

@@ -1,0 +1,71 @@
+.pf-portfolio-work-card {
+  display: block;
+  max-width: var(--pf-ref-size-468);
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+.pf-portfolio-work-card:hover {
+  transform: translateY(-4px);
+}
+
+.pf-portfolio-work-card__media {
+  position: relative;
+  aspect-ratio: 16 / 11;
+  border-radius: var(--pf-comp-portfolio-work-card-radius);
+  border: var(--pf-sys-size-control-border-width) solid
+    var(--pf-comp-portfolio-work-card-border);
+  background: var(--pf-comp-portfolio-work-card-media-bg);
+  overflow: hidden;
+}
+
+.pf-portfolio-work-card__num {
+  position: absolute;
+  left: var(--pf-sys-spacing-l);
+  bottom: var(--pf-sys-spacing-md);
+  font-family: var(--pf-comp-portfolio-work-card-num-font);
+  font-size: var(--pf-ref-size-46);
+  line-height: 1;
+  color: var(--pf-comp-portfolio-work-card-num-color);
+  opacity: var(--pf-ref-opacity-50);
+}
+
+.pf-portfolio-work-card__body {
+  padding-top: var(--pf-sys-spacing-l);
+}
+
+.pf-portfolio-work-card__tag {
+  display: block;
+  font-family: var(--pf-comp-portfolio-button-font);
+  font-size: var(--pf-comp-portfolio-work-card-tag-size);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--pf-comp-portfolio-work-card-tag-color);
+}
+
+.pf-portfolio-work-card__title {
+  margin: var(--pf-sys-spacing-sm) 0 var(--pf-sys-spacing-xs);
+  font-family: var(--pf-comp-portfolio-work-card-title-font);
+  font-size: var(--pf-comp-portfolio-work-card-title-size);
+  font-weight: var(--pf-sys-weight-portfolio-display);
+  line-height: 1.05;
+  color: var(--pf-comp-portfolio-work-card-title-color);
+}
+
+.pf-portfolio-work-card__desc {
+  margin: 0;
+  max-width: 48ch;
+  font-family: var(--pf-comp-portfolio-button-font);
+  font-size: var(--pf-comp-portfolio-work-card-desc-size);
+  line-height: 1.55;
+  color: var(--pf-comp-portfolio-work-card-desc-color);
+}
+
+.pf-portfolio-work-card__more {
+  display: inline-block;
+  margin-top: var(--pf-sys-spacing-md);
+  font-family: var(--pf-comp-portfolio-button-font);
+  font-size: var(--pf-sys-size-portfolio-text-sm);
+  font-weight: var(--pf-sys-weight-portfolio-medium);
+  color: var(--pf-comp-portfolio-work-card-more-color);
+}

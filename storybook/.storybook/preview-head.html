@@ -1,0 +1,28 @@
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap"
+  rel="stylesheet"
+/>
+<script>
+  (() => {
+    const marker = "__prototypeInspectorResizeObserverLoopGuard";
+    const message = "ResizeObserver loop completed with undelivered notifications";
+
+    if (window[marker]) {
+      return;
+    }
+
+    window[marker] = true;
+    window.addEventListener(
+      "error",
+      (event) => {
+        if (typeof event.message === "string" && event.message.includes(message)) {
+          event.preventDefault();
+          event.stopImmediatePropagation();
+        }
+      },
+      true,
+    );
+  })();
+</script>

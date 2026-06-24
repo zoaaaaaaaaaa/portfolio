@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Europe Jobs Board — Case Study</title>
+  <meta name="description" content="A job monitor I built to help my partner find work abroad — quietly scanning dozens of European markets so he doesn't have to. Solo, with AI as my force multiplier." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__brand" href="index.html">Your Name</a>
+      <ul class="nav__links">
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a class="nav__cta" href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="case">
+    <a class="case__back" href="index.html#work">← All work</a>
+
+    <header class="case-hero">
+      <p class="case-hero__tags">Full-stack · Data pipeline · Automation (solo) · 2026</p>
+      <h1 class="case-hero__title">Europe Jobs Board</h1>
+      <p class="case-hero__sub">A job monitor I built to help my partner find work abroad — quietly scanning dozens of European markets so he doesn't have to. Solo, with AI as my force multiplier.</p>
+    </header>
+
+    <div class="case-cover" data-accent="3"></div>
+
+    <ul class="metrics">
+      <li class="metric"><span class="metric__num">8 sources</span><span class="metric__label">Across Europe</span></li>
+      <li class="metric"><span class="metric__num">Daily</span><span class="metric__label">Self-monitoring</span></li>
+      <li class="metric"><span class="metric__num">End-to-end</span><span class="metric__label">Solo</span></li>
+      <li class="metric"><span class="metric__num">Live</span><span class="metric__label">In daily use</span></li>
+    </ul>
+
+    <article class="case-body">
+      <section class="case-section">
+        <h2>Background</h2>
+        <p>My partner and I are in our thirties and want to spend these years living and working abroad — ideally somewhere in Europe. But "Europe" isn't one job market; it's dozens, each with its own sites, languages, and hiring norms. Checking LinkedIn and every national board by hand would have cost hours a week — hours my partner didn't have, since the search sat on top of a full-time job. So instead of him doing the searching, I built something to do the watching: a job monitor that scans the sources for us and surfaces what's actually out there, country by country.</p>
+      </section>
+
+      <section class="case-section">
+        <h2>Strategy</h2>
+        <p>The core decision was to flip the work from <em>searching</em> to <em>monitoring</em>. A person can't realistically re-check dozens of job sites across a dozen countries every day; a system can. So I built one that runs the searches on a schedule and brings the results to us — and made it sharper over time with a simple feedback loop: when my partner waves off a job, one click logs why, and I retune the searches from those reasons each week. The goal was simple: turn an impossible daily chore into a short list he could act on between meetings.</p>
+      </section>
+
+      <section class="case-section">
+        <h2>Detail</h2>
+        <ul class="detail-list">
+          <li><strong>A monitor that does the watching.</strong> Scrapers check eight sources across European markets every weekday — including VPN-gated ones like Germany's StepStone — and the board updates itself, with its own alert if a sync ever fails. My partner stopped checking sites; the sites started reporting to him.</li>
+          <li><strong>A filter that learns from "no."</strong> Any bad match is one click from a reason — picked or typed in — and those reasons cluster <em>by country</em>, because a dealbreaker in one market is normal in another (an undisclosed salary is routine in the Nordics; a missing EU work permit isn't). I review the patterns weekly to retune each market's searches, so the list gets quieter as it learns what to stop surfacing.</li>
+          <li><strong>Application drafts from the listing itself.</strong> Every job wants the CV and cover letter tweaked to fit, which is the part that quietly eats an evening — so I built an AI step that reads a listing's details and generates a tailored CV and cover-letter draft on the spot, turning the worst part of applying into something to refine rather than write from scratch.</li>
+          <li><strong>Built to fit a working life.</strong> Multi-user accounts, saved favorites, document storage, and per-application status tracking — so the hunt slots into the cracks of a full-time job instead of demanding a free evening.</li>
+        </ul>
+      </section>
+
+      <section class="case-section">
+        <h2>Result</h2>
+        <p>My partner opens it every morning — it's the default starting point now, a short list with coffee instead of a night lost to a dozen open tabs. It's live, multi-user, and still scanning every weekday — a full product I built solo, end to end, with AI as the force multiplier that let one person ship the pipeline, the monitor, and the loop that keeps it sharp.</p>
+      </section>
+    </article>
+
+    <nav class="case-nav" aria-label="Case studies">
+      <a class="case-nav__link" href="case-investing-backoffice.html">← Prev: Personal Investing Back-Office</a>
+      <a class="case-nav__link case-nav__link--next" href="case-spellbook.html">Next: Spellbook →</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Your Name. Designed &amp; built from scratch.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

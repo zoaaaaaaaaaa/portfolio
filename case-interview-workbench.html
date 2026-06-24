@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Interview Workbench — Case Study</title>
+  <meta name="description" content="Turning interview recordings into structured hiring evaluations — designed, built, and shipped solo, end to end." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a class="nav__brand" href="index.html">Your Name</a>
+      <ul class="nav__links">
+        <li><a href="index.html#work">Work</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a class="nav__cta" href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="case">
+    <a class="case__back" href="index.html#work">← All work</a>
+
+    <header class="case-hero">
+      <p class="case-hero__tags">Product Design · Frontend · Deployment (solo) · 2026</p>
+      <h1 class="case-hero__title">AI Interview Workbench</h1>
+      <p class="case-hero__sub">Turning interview recordings into structured hiring evaluations — designed, built, and shipped solo, end to end.</p>
+    </header>
+
+    <div class="case-cover" data-accent="1"></div>
+
+    <ul class="metrics">
+      <li class="metric"><span class="metric__num">~80%</span><span class="metric__label">Write-up time cut</span></li>
+      <li class="metric"><span class="metric__num">Every team</span><span class="metric__label">Adoption</span></li>
+      <li class="metric"><span class="metric__num">Design→Deploy</span><span class="metric__label">Solo</span></li>
+      <li class="metric"><span class="metric__num">Live</span><span class="metric__label">Status</span></li>
+    </ul>
+
+    <article class="case-body">
+      <section class="case-section">
+        <h2>Background</h2>
+        <p>Our hiring platform allowed one evaluator per interview — but two of us were always in the room. Every session ended with a manual handoff: emailing recordings, sharing memos, reconstructing each other's notes before either of us could write a word. The evaluation form made it worse, so we'd both independently built the <em>same</em> workaround — upload the recording to NotebookLM with our HR format, open a separate GPT session to draft the behavioural answers, then copy everything back by hand. Five interviews a week, same friction every time. When two people invent the identical hack, that's a product waiting to be built. I built it.</p>
+      </section>
+
+      <section class="case-section">
+        <h2>Strategy</h2>
+        <p>The key decision was what <em>not</em> to build. I deliberately didn't create a new AI interface for people to learn — we already knew what a good evaluation looked like: two specific forms, fixed fields, consistent language. So I made the AI's output land <em>inside the artifact people already trusted</em>, not beside it. The AI does the transcription, analysis, and first draft; the interviewer opens a near-complete evaluation and makes it theirs. And I scoped it to the whole chain — the two-interviewer coordination and the per-role context overhead, not just the writing — because patching one link would have left the workaround alive.</p>
+      </section>
+
+      <section class="case-section">
+        <h2>Detail</h2>
+        <ul class="detail-list">
+          <li><strong>Match the output, not add an interface.</strong> The generated evaluation maps field-for-field onto the two forms the team already used — adoption cost was effectively zero.</li>
+          <li><strong>Role context, set up once.</strong> Each job function links to its live JD, so the AI knows the role without anyone writing a prompt. Configure once, runs for every future interview.</li>
+          <li><strong>Bias excluded by design.</strong> Scoring draws only from the recording, the candidate's own behavioural examples, and job-fit notes. Background, education, and referrals never enter the input.</li>
+        </ul>
+      </section>
+
+      <section class="case-section">
+        <h2>Result</h2>
+        <p>What started as a tool for the design team — where I was running up to five interviews a week — spread by word of mouth to every function in the company. It cut write-up time by ~80% per interview; a one-hour recording turns around in ~20 seconds. Built and shipped solo, design through deployment.</p>
+      </section>
+    </article>
+
+    <nav class="case-nav" aria-label="Case studies">
+      <a class="case-nav__link" href="index.html#work">← All work</a>
+      <a class="case-nav__link case-nav__link--next" href="case-investing-backoffice.html">Next: Personal Investing Back-Office →</a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Your Name. Designed &amp; built from scratch.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
